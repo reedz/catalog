@@ -1,0 +1,569 @@
+execve("./SimpleHttpServer", ["./SimpleHttpServer"], 0x7ffca4390610 /* 15 vars */) = 0
+brk(NULL)                               = 0x562bcb192000
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c80c6000
+access("/etc/ld.so.preload", R_OK)      = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=47231, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 47231, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7fe8c80ba000
+close(3)                                = 0
+openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=911904, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 913680, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7fe8c7fda000
+mmap(0x7fe8c7fea000, 475136, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x10000) = 0x7fe8c7fea000
+mmap(0x7fe8c805e000, 368640, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x84000) = 0x7fe8c805e000
+mmap(0x7fe8c80b8000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xdd000) = 0x7fe8c80b8000
+close(3)                                = 0
+openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\20t\2\0\0\0\0\0"..., 832) = 832
+pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+newfstatat(3, "", {st_mode=S_IFREG|0755, st_size=1926232, ...}, AT_EMPTY_PATH) = 0
+pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+mmap(NULL, 1974096, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7fe8c7df8000
+mmap(0x7fe8c7e1e000, 1400832, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x26000) = 0x7fe8c7e1e000
+mmap(0x7fe8c7f74000, 339968, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x17c000) = 0x7fe8c7f74000
+mmap(0x7fe8c7fc7000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1cf000) = 0x7fe8c7fc7000
+mmap(0x7fe8c7fcd000, 53072, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fe8c7fcd000
+close(3)                                = 0
+mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c7df5000
+arch_prctl(ARCH_SET_FS, 0x7fe8c7df5840) = 0
+set_tid_address(0x7fe8c7df5b10)         = 6135
+set_robust_list(0x7fe8c7df5b20, 24)     = 0
+rseq(0x7fe8c7df6160, 0x20, 0, 0x53053053) = 0
+mprotect(0x7fe8c7fc7000, 16384, PROT_READ) = 0
+mprotect(0x7fe8c80b8000, 4096, PROT_READ) = 0
+mprotect(0x562b906a4000, 8192, PROT_READ) = 0
+mprotect(0x7fe8c80f9000, 8192, PROT_READ) = 0
+prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+munmap(0x7fe8c80ba000, 47231)           = 0
+rt_sigaction(SIGSEGV, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGSEGV, {sa_handler=0x562b8fe2a1b0, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe8c7e34050}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGFPE, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGFPE, {sa_handler=0x562b8fe2a2d0, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe8c7e34050}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fe8c7e34050}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=0}, 8) = 0
+openat(AT_FDCWD, "/sys/devices/system/cpu/online", O_RDONLY|O_CLOEXEC) = 3
+read(3, "0-3\n", 1024)                  = 4
+close(3)                                = 0
+membarrier(MEMBARRIER_CMD_QUERY, 0)     = 0x3ff (MEMBARRIER_CMD_GLOBAL|MEMBARRIER_CMD_GLOBAL_EXPEDITED|MEMBARRIER_CMD_REGISTER_GLOBAL_EXPEDITED|MEMBARRIER_CMD_PRIVATE_EXPEDITED|MEMBARRIER_CMD_REGISTER_PRIVATE_EXPEDITED|MEMBARRIER_CMD_PRIVATE_EXPEDITED_SYNC_CORE|MEMBARRIER_CMD_REGISTER_PRIVATE_EXPEDITED_SYNC_CORE|MEMBARRIER_CMD_PRIVATE_EXPEDITED_RSEQ|MEMBARRIER_CMD_REGISTER_PRIVATE_EXPEDITED_RSEQ|0x200)
+membarrier(MEMBARRIER_CMD_REGISTER_PRIVATE_EXPEDITED, 0) = 0
+statfs("/sys/fs/cgroup", {f_type=TMPFS_MAGIC, f_bsize=4096, f_blocks=1024, f_bfree=1024, f_bavail=1024, f_files=1024, f_ffree=1008, f_fsid={val=[0x7ff0aff4, 0xb8c5efe5]}, f_namelen=255, f_frsize=4096, f_flags=ST_VALID|ST_RDONLY|ST_NOSUID|ST_NODEV|ST_NOEXEC}) = 0
+getrandom("\x72\xf7\x97\x9a\xb9\x8d\x91\xec", 8, GRND_NONBLOCK) = 8
+brk(NULL)                               = 0x562bcb192000
+brk(0x562bcb1b3000)                     = 0x562bcb1b3000
+openat(AT_FDCWD, "/proc/self/mountinfo", O_RDONLY) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0444, st_size=0, ...}, AT_EMPTY_PATH) = 0
+read(3, "122 65 0:46 /lxd/storage-pools/d"..., 1024) = 1024
+read(3, "yfs rw\n131 125 0:11 / /sys/kerne"..., 1024) = 1024
+read(3, "-card0 /dev/dri/card0 rw,relatim"..., 1024) = 1024
+read(3, "scard,space_cache=v2,user_subvol"..., 1024) = 1024
+read(3, "n.dev-net-tun /dev/net/tun rw,re"..., 1024) = 1024
+read(3, "0:53 /proc/swaps /proc/swaps rw,"..., 1024) = 1024
+read(3, "devtmpfs devtmpfs rw,size=331331"..., 1024) = 1024
+read(3, "odes=1024,mode=755,uid=1000000,g"..., 1024) = 1024
+read(3, "/sys/fs/cgroup/freezer rw,nosuid"..., 1024) = 1024
+read(3, "/var/lib/docker/overlay2/1e4eb99"..., 1024) = 215
+read(3, "", 1024)                       = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/proc/self/cgroup", O_RDONLY) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0444, st_size=0, ...}, AT_EMPTY_PATH) = 0
+read(3, "11:name=systemd:/user.slice/user"..., 1024) = 335
+close(3)                                = 0
+getpid()                                = 6135
+sched_getaffinity(6135, 128, [0 1 2 3]) = 8
+get_mempolicy(NULL, NULL, 0, NULL, 0)   = -1 ENOSYS (Function not implemented)
+sysinfo({uptime=88759, loads=[4128, 20352, 11072], totalram=6788141056, freeram=186028032, sharedram=348876800, bufferram=167936, totalswap=0, freeswap=0, procs=392, totalhigh=0, freehigh=0, mem_unit=1}) = 0
+statfs("/sys/fs/cgroup", {f_type=TMPFS_MAGIC, f_bsize=4096, f_blocks=1024, f_bfree=1024, f_bavail=1024, f_files=1024, f_ffree=1008, f_fsid={val=[0x7ff0aff4, 0xb8c5efe5]}, f_namelen=255, f_frsize=4096, f_flags=ST_VALID|ST_RDONLY|ST_NOSUID|ST_NODEV|ST_NOEXEC}) = 0
+openat(AT_FDCWD, "/proc/self/mountinfo", O_RDONLY) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0444, st_size=0, ...}, AT_EMPTY_PATH) = 0
+read(3, "122 65 0:46 /lxd/storage-pools/d"..., 1024) = 1024
+read(3, "yfs rw\n131 125 0:11 / /sys/kerne"..., 1024) = 1024
+read(3, "-card0 /dev/dri/card0 rw,relatim"..., 1024) = 1024
+read(3, "scard,space_cache=v2,user_subvol"..., 1024) = 1024
+read(3, "n.dev-net-tun /dev/net/tun rw,re"..., 1024) = 1024
+read(3, "0:53 /proc/swaps /proc/swaps rw,"..., 1024) = 1024
+read(3, "devtmpfs devtmpfs rw,size=331331"..., 1024) = 1024
+read(3, "odes=1024,mode=755,uid=1000000,g"..., 1024) = 1024
+read(3, "/sys/fs/cgroup/freezer rw,nosuid"..., 1024) = 1024
+read(3, "/var/lib/docker/overlay2/1e4eb99"..., 1024) = 215
+read(3, "", 1024)                       = 0
+close(3)                                = 0
+openat(AT_FDCWD, "/proc/self/cgroup", O_RDONLY) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0444, st_size=0, ...}, AT_EMPTY_PATH) = 0
+read(3, "11:name=systemd:/user.slice/user"..., 1024) = 335
+close(3)                                = 0
+getpid()                                = 6135
+sched_getaffinity(6135, 128, [0 1 2 3]) = 8
+openat(AT_FDCWD, "/sys/fs/cgroup/cpu,cpuacct/user.slice/cpu.cfs_quota_us", O_RDONLY) = 3
+newfstatat(3, "", {st_mode=S_IFREG|0644, st_size=0, ...}, AT_EMPTY_PATH) = 0
+read(3, "-1\n", 4096)                   = 3
+close(3)                                = 0
+rt_sigaction(SIGRT_2, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGRT_2, {sa_handler=0x562b8fe25780, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe8c7e34050}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+openat(AT_FDCWD, "/dev/urandom", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\320|\272A\177\305J\212\203\207\376K\317\\\336\7", 16) = 16
+getpid()                                = 6135
+openat(AT_FDCWD, "/proc/6135/stat", O_RDONLY) = 4
+newfstatat(4, "", {st_mode=S_IFREG|0444, st_size=0, ...}, AT_EMPTY_PATH) = 0
+read(4, "6135 (SimpleHttpServe) R 6132 61"..., 1024) = 324
+close(4)                                = 0
+socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 4
+fchmod(4, 0600)                         = 0
+bind(4, {sa_family=AF_UNIX, sun_path="/tmp/dotnet-diagnostic-6135-8875871-socket"}, 110) = 0
+listen(4, 255)                          = 0
+rt_sigaction(SIGRT_1, {sa_handler=0x7fe8c7e7e720, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe8c7e34050}, NULL, 8) = 0
+rt_sigprocmask(SIG_UNBLOCK, [RTMIN RT_1], NULL, 8) = 0
+mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fe8c75f4000
+mprotect(0x7fe8c75f5000, 8388608, PROT_READ|PROT_WRITE) = 0
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fe8c7df4990, parent_tid=0x7fe8c7df4990, exit_signal=0, stack=0x7fe8c75f4000, stack_size=0x7ffe80, tls=0x7fe8c7df46c0} => {parent_tid=[6136]}, 88) = 6136
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fe8c6df3000
+mprotect(0x7fe8c6df4000, 8388608, PROT_READ|PROT_WRITE) = 0
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fe8c75f3990, parent_tid=0x7fe8c75f3990, exit_signal=0, stack=0x7fe8c6df3000, stack_size=0x7ffe80, tls=0x7fe8c75f36c0} => {parent_tid=[6137]}, 88) = 6137
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+openat(AT_FDCWD, "/sys/fs/cgroup/memory/user.slice/user-1000.slice/user@1000.service/memory.use_hierarchy", O_RDONLY) = 5
+newfstatat(5, "", {st_mode=S_IFREG|0644, st_size=0, ...}, AT_EMPTY_PATH) = 0
+read(5, "1\n", 4096)                    = 2
+close(5)                                = 0
+openat(AT_FDCWD, "/sys/fs/cgroup/memory/user.slice/user-1000.slice/user@1000.service/memory.stat", O_RDONLY) = 5
+newfstatat(5, "", {st_mode=S_IFREG|0444, st_size=0, ...}, AT_EMPTY_PATH) = 0
+read(5, "cache 1147068416\nrss 698060800\nr"..., 4096) = 877
+close(5)                                = 0
+prlimit64(0, RLIMIT_AS, NULL, {rlim_cur=RLIM64_INFINITY, rlim_max=RLIM64_INFINITY}) = 0
+mmap(NULL, 274877911040, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fa8b7fff000
+munmap(0x7fa8b7fff000, 4096)            = 0
+madvise(0x7fa8b8000000, 274877906944, MADV_DONTDUMP) = 0
+mmap(NULL, 266240, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c6db2000
+openat(AT_FDCWD, "/sys/devices/system/cpu/cpu0/cache/index0/size", O_RDONLY) = 5
+newfstatat(5, "", {st_mode=S_IFREG|0444, st_size=4, ...}, AT_EMPTY_PATH) = 0
+read(5, "32K\n", 4096)                  = 4
+close(5)                                = 0
+openat(AT_FDCWD, "/sys/devices/system/cpu/cpu0/cache/index0/level", O_RDONLY) = 5
+newfstatat(5, "", {st_mode=S_IFREG|0444, st_size=2, ...}, AT_EMPTY_PATH) = 0
+read(5, "1\n", 4096)                    = 2
+close(5)                                = 0
+openat(AT_FDCWD, "/sys/devices/system/cpu/cpu0/cache/index1/size", O_RDONLY) = 5
+newfstatat(5, "", {st_mode=S_IFREG|0444, st_size=4, ...}, AT_EMPTY_PATH) = 0
+read(5, "64K\n", 4096)                  = 4
+close(5)                                = 0
+openat(AT_FDCWD, "/sys/devices/system/cpu/cpu0/cache/index1/level", O_RDONLY) = 5
+newfstatat(5, "", {st_mode=S_IFREG|0444, st_size=2, ...}, AT_EMPTY_PATH) = 0
+read(5, "1\n", 4096)                    = 2
+close(5)                                = 0
+openat(AT_FDCWD, "/sys/devices/system/cpu/cpu0/cache/index2/size", O_RDONLY) = 5
+newfstatat(5, "", {st_mode=S_IFREG|0444, st_size=6, ...}, AT_EMPTY_PATH) = 0
+read(5, "2048K\n", 4096)                = 6
+close(5)                                = 0
+openat(AT_FDCWD, "/sys/devices/system/cpu/cpu0/cache/index2/level", O_RDONLY) = 5
+newfstatat(5, "", {st_mode=S_IFREG|0444, st_size=2, ...}, AT_EMPTY_PATH) = 0
+read(5, "2\n", 4096)                    = 2
+close(5)                                = 0
+openat(AT_FDCWD, "/sys/devices/system/cpu/cpu0/cache/index3/size", O_RDONLY) = 5
+newfstatat(5, "", {st_mode=S_IFREG|0444, st_size=6, ...}, AT_EMPTY_PATH) = 0
+read(5, "6144K\n", 4096)                = 6
+close(5)                                = 0
+openat(AT_FDCWD, "/sys/devices/system/cpu/cpu0/cache/index3/level", O_RDONLY) = 5
+newfstatat(5, "", {st_mode=S_IFREG|0444, st_size=2, ...}, AT_EMPTY_PATH) = 0
+read(5, "3\n", 4096)                    = 2
+close(5)                                = 0
+openat(AT_FDCWD, "/sys/devices/system/cpu/cpu0/cache/index4/size", O_RDONLY) = -1 ENOENT (No such file or directory)
+mmap(NULL, 2495287296, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fa82344f000
+madvise(0x7fa82344f000, 2495287296, MADV_DONTDUMP) = 0
+mprotect(0x7fa82344f000, 159744, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa82344f000, 159744, MADV_DODUMP) = 0
+mprotect(0x7fa82b44f000, 159744, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa82b44f000, 159744, MADV_DODUMP) = 0
+mprotect(0x7fa83344f000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa83344f000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa83346f000, 81920, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa83346f000, 81920, MADV_DODUMP) = 0
+mprotect(0x7fa83746f000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa83746f000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa83747f000, 16384, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa83747f000, 16384, MADV_DODUMP) = 0
+mmap(NULL, 823296, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c6ce9000
+mmap(NULL, 823296, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c6c20000
+openat(AT_FDCWD, "/proc/meminfo", O_RDONLY) = 5
+newfstatat(5, "", {st_mode=S_IFREG|0444, st_size=1419, ...}, AT_EMPTY_PATH) = 0
+read(5, "MemTotal:        6629044 kB\nMemF"..., 4096) = 1419
+close(5)                                = 0
+prlimit64(0, RLIMIT_AS, NULL, {rlim_cur=RLIM64_INFINITY, rlim_max=RLIM64_INFINITY}) = 0
+mprotect(0x7fa8c0000000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0000000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8c0400000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0400000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8c0800000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0800000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8c3000000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c3000000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8b8000000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8b8000000, 4096, MADV_DODUMP) = 0
+mmap(NULL, 151552, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c6bfb000
+mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fe8c63fa000
+mprotect(0x7fe8c63fb000, 8388608, PROT_READ|PROT_WRITE) = 0
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fe8c6bfa990, parent_tid=0x7fe8c6bfa990, exit_signal=0, stack=0x7fe8c63fa000, stack_size=0x7ffe80, tls=0x7fe8c6bfa6c0} => {parent_tid=[6138]}, 88) = 6138
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+mprotect(0x7fa8c0c00000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0c00000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8c1000000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c1000000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8c1400000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c1400000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8c5000000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c5000000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8ba000000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8ba000000, 4096, MADV_DODUMP) = 0
+mmap(NULL, 151552, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c63d5000
+mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fe8c5bd4000
+mprotect(0x7fe8c5bd5000, 8388608, PROT_READ|PROT_WRITE) = 0
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fe8c63d4990, parent_tid=0x7fe8c63d4990, exit_signal=0, stack=0x7fe8c5bd4000, stack_size=0x7ffe80, tls=0x7fe8c63d46c0} => {parent_tid=[6139]}, 88) = 6139
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+mprotect(0x7fa8c1800000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c1800000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8c1c00000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c1c00000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8c2000000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c2000000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8c7000000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c7000000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8bc000000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8bc000000, 4096, MADV_DODUMP) = 0
+mmap(NULL, 151552, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c5baf000
+mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fe8c53ae000
+mprotect(0x7fe8c53af000, 8388608, PROT_READ|PROT_WRITE) = 0
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fe8c5bae990, parent_tid=0x7fe8c5bae990, exit_signal=0, stack=0x7fe8c53ae000, stack_size=0x7ffe80, tls=0x7fe8c5bae6c0} => {parent_tid=[6140]}, 88) = 6140
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+mprotect(0x7fa8c2400000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c2400000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8c2800000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c2800000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8c2c00000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c2c00000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8c9000000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c9000000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8be000000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8be000000, 4096, MADV_DODUMP) = 0
+mmap(NULL, 151552, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c5389000
+brk(0x562bcb1d4000)                     = 0x562bcb1d4000
+mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fe8c4b88000
+mprotect(0x7fe8c4b89000, 8388608, PROT_READ|PROT_WRITE) = 0
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fe8c5388990, parent_tid=0x7fe8c5388990, exit_signal=0, stack=0x7fe8c4b88000, stack_size=0x7ffe80, tls=0x7fe8c53886c0} => {parent_tid=[6141]}, 88) = 6141
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+futex(0x562bcb199408, FUTEX_WAKE_PRIVATE, 2147483647) = 3
+futex(0x562bcb199410, FUTEX_WAKE_PRIVATE, 1) = 0
+futex(0x562bcb199a38, FUTEX_WAKE_PRIVATE, 2147483647) = 3
+futex(0x562bcb199a40, FUTEX_WAKE_PRIVATE, 1) = 1
+futex(0x562bcb199aa8, FUTEX_WAKE_PRIVATE, 2147483647) = 3
+futex(0x562bcb199ab0, FUTEX_WAKE_PRIVATE, 1) = 0
+mmap(NULL, 126976, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c4b69000
+munmap(0x7fe8c4b69000, 28672)           = 0
+munmap(0x7fe8c4b80000, 32768)           = 0
+madvise(0x7fe8c4b70000, 65536, MADV_DONTDUMP) = 0
+mprotect(0x7fe8c4b70000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fe8c4b70000, 4096, MADV_DODUMP) = 0
+mmap(NULL, 126976, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c4b51000
+munmap(0x7fe8c4b51000, 61440)           = 0
+madvise(0x7fe8c4b60000, 65536, MADV_DONTDUMP) = 0
+mprotect(0x7fe8c4b60000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fe8c4b60000, 4096, MADV_DODUMP) = 0
+mmap(NULL, 126976, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c4b41000
+munmap(0x7fe8c4b41000, 61440)           = 0
+madvise(0x7fe8c4b50000, 65536, MADV_DONTDUMP) = 0
+mprotect(0x7fe8c4b50000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fe8c4b50000, 4096, MADV_DODUMP) = 0
+mmap(NULL, 126976, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c4b31000
+munmap(0x7fe8c4b31000, 61440)           = 0
+madvise(0x7fe8c4b40000, 65536, MADV_DONTDUMP) = 0
+mprotect(0x7fe8c4b40000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fe8c4b40000, 4096, MADV_DODUMP) = 0
+mprotect(0x562b90517000, 4096, PROT_READ|PROT_WRITE) = 0
+mprotect(0x562b90517000, 4096, PROT_READ) = 0
+rt_sigprocmask(SIG_UNBLOCK, [RT_2], NULL, 8) = 0
+gettid()                                = 6135
+openat(AT_FDCWD, "/proc/self/maps", O_RDONLY|O_CLOEXEC) = 5
+prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+newfstatat(5, "", {st_mode=S_IFREG|0444, st_size=0, ...}, AT_EMPTY_PATH) = 0
+read(5, "562b8fdab000-562b8fdbf000 r--p 0"..., 1024) = 1024
+read(5, "00-562b906c3000 rw-p 008fa000 00"..., 1024) = 1024
+read(5, "fa837470000-7fa83747f000 ---p 00"..., 1024) = 1024
+read(5, " 0 \n7fa8c1400000-7fa8c1401000 rw"..., 1024) = 1024
+read(5, "00:00 0 \n7fa8c9001000-7fe8b80000"..., 1024) = 1024
+read(5, "0000 00:00 0 \n7fe8c63fa000-7fe8c"..., 1024) = 1024
+read(5, "7fe8c805e000 r-xp 00010000 00:2e"..., 1024) = 1024
+read(5, " /usr/lib/x86_64-linux-gnu/ld-li"..., 1024) = 373
+close(5)                                = 0
+sched_getaffinity(6135, 32, [0 1 2 3])  = 8
+mprotect(0x7fa8c0801000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0801000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8b8001000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8b8001000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fe8c4b61000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fe8c4b61000, 4096, MADV_DODUMP) = 0
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c80c5000
+lstat("/etc/localtime", {st_mode=S_IFLNK|0777, st_size=35, ...}) = 0
+stat("/etc/localtime", {st_mode=S_IFREG|0644, st_size=2301, ...}) = 0
+openat(AT_FDCWD, "/etc/localtime", O_RDONLY|O_CLOEXEC) = 5
+fstat(5, {st_mode=S_IFREG|0644, st_size=2301, ...}) = 0
+flock(5, LOCK_SH|LOCK_NB)               = 0
+fstat(5, {st_mode=S_IFREG|0644, st_size=2301, ...}) = 0
+pread64(5, "TZif2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\10\0\0\0\10\0\0\0\0"..., 2301, 0) = 2301
+flock(5, LOCK_UN)                       = 0
+close(5)                                = 0
+readlink("/etc/localtime", "../usr/share/zoneinfo/Europe/Pra"..., 256) = 35
+mprotect(0x7fa8c0811000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0811000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0821000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0821000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0831000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0831000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0841000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0841000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0851000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0851000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0861000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0861000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0871000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0871000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0881000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0881000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0891000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0891000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c08a1000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c08a1000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c08b1000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c08b1000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c08c1000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c08c1000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c08d1000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c08d1000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c08e1000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c08e1000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c08f1000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c08f1000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0901000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0901000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0911000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0911000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0921000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0921000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0931000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0931000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0941000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0941000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0951000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0951000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0961000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0961000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0971000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0971000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0981000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0981000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0991000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0991000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c09a1000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c09a1000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c09b1000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c09b1000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c09c1000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c09c1000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c09d1000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c09d1000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c09e1000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c09e1000, 65536, MADV_DODUMP) = 0
+read(3, "w\240=\221\211\214\246Q", 8)   = 8
+getcwd("/home/reznikdi/catalog/library/dotnet/10/bin/Release/net10.0/linux-x64/publish", 256) = 79
+readlink("/proc", 0x7ffde91f3d40, 1023) = -1 EINVAL (Invalid argument)
+readlink("/proc/self", "6135", 1023)    = 4
+readlink("/proc/6135", 0x7ffde91f3d40, 1023) = -1 EINVAL (Invalid argument)
+readlink("/proc/6135/exe", "/home/reznikdi/catalog/library/d"..., 1023) = 95
+readlink("/home", 0x7ffde91f3d40, 1023) = -1 EINVAL (Invalid argument)
+readlink("/home/reznikdi", 0x7ffde91f3d40, 1023) = -1 EINVAL (Invalid argument)
+readlink("/home/reznikdi/catalog", 0x7ffde91f3d40, 1023) = -1 EINVAL (Invalid argument)
+readlink("/home/reznikdi/catalog/library", 0x7ffde91f3d40, 1023) = -1 EINVAL (Invalid argument)
+readlink("/home/reznikdi/catalog/library/dotnet", 0x7ffde91f3d40, 1023) = -1 EINVAL (Invalid argument)
+readlink("/home/reznikdi/catalog/library/dotnet/10", 0x7ffde91f3d40, 1023) = -1 EINVAL (Invalid argument)
+readlink("/home/reznikdi/catalog/library/dotnet/10/bin", 0x7ffde91f3d40, 1023) = -1 EINVAL (Invalid argument)
+readlink("/home/reznikdi/catalog/library/dotnet/10/bin/Release", 0x7ffde91f3d40, 1023) = -1 EINVAL (Invalid argument)
+readlink("/home/reznikdi/catalog/library/dotnet/10/bin/Release/net10.0", 0x7ffde91f3d40, 1023) = -1 EINVAL (Invalid argument)
+readlink("/home/reznikdi/catalog/library/dotnet/10/bin/Release/net10.0/linux-x64", 0x7ffde91f3d40, 1023) = -1 EINVAL (Invalid argument)
+readlink("/home/reznikdi/catalog/library/dotnet/10/bin/Release/net10.0/linux-x64/publish", 0x7ffde91f3d40, 1023) = -1 EINVAL (Invalid argument)
+readlink("/home/reznikdi/catalog/library/dotnet/10/bin/Release/net10.0/linux-x64/publish/SimpleHttpServer", 0x7ffde91f3d40, 1023) = -1 EINVAL (Invalid argument)
+mmap(NULL, 4194304, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c4740000
+mprotect(0x7fe8c4740000, 65536, PROT_READ|PROT_WRITE) = 0
+mprotect(0x7fa8c09f1000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c09f1000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0a01000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0a01000, 65536, MADV_DODUMP) = 0
+stat("/home/reznikdi/catalog/library/dotnet/10/bin/Release/net10.0/linux-x64/publish/", {st_mode=S_IFDIR|0755, st_size=278, ...}) = 0
+mprotect(0x7fe8c4b51000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fe8c4b51000, 4096, MADV_DODUMP) = 0
+lstat("/home/reznikdi/catalog/library/dotnet/10/bin/Release/net10.0/linux-x64/publish/appsettings.json", 0x7ffde91f3e70) = -1 ENOENT (No such file or directory)
+read(3, "\326\313\25\374\2727k\0232@\30t\321\354\330\255\257\f\322\323\220|`\261W\233^\336\320o\353q", 32) = 32
+mprotect(0x7fe8c4b71000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fe8c4b71000, 4096, MADV_DODUMP) = 0
+lstat("/home/reznikdi/catalog/library/dotnet/10/bin/Release/net10.0/linux-x64/publish/appsettings.Production.json", 0x7ffde91f3e70) = -1 ENOENT (No such file or directory)
+mprotect(0x7fa8c0a11000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0a11000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0a21000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0a21000, 65536, MADV_DODUMP) = 0
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c80c4000
+stat("/home/reznikdi/catalog/library/dotnet/10/bin/Release/net10.0/linux-x64/publish", {st_mode=S_IFDIR|0755, st_size=278, ...}) = 0
+stat("/home/reznikdi/catalog/library/dotnet/10/bin/Release/net10.0/linux-x64/publish/wwwroot", 0x7ffde91f3e68) = -1 ENOENT (No such file or directory)
+mprotect(0x7fa8c0a31000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0a31000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fe8c4b41000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fe8c4b41000, 4096, MADV_DODUMP) = 0
+mprotect(0x7fa8c0a41000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0a41000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0a51000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0a51000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0a61000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0a61000, 65536, MADV_DODUMP) = 0
+mprotect(0x7fa8c0a71000, 65536, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fa8c0a71000, 65536, MADV_DODUMP) = 0
+futex(0x562bcb1999c8, FUTEX_WAKE_PRIVATE, 2147483647) = 1
+futex(0x562bcb1999d0, FUTEX_WAKE_PRIVATE, 1) = 1
+futex(0x562bcb19eed8, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY) = 0
+futex(0x562bcb19eee0, FUTEX_WAKE_PRIVATE, 1) = 0
+futex(0x562bcb1991b8, FUTEX_WAKE_PRIVATE, 2147483647) = 1
+futex(0x562bcb1991c0, FUTEX_WAKE_PRIVATE, 1) = 1
+brk(0x562bcb1f5000)                     = 0x562bcb1f5000
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c80c3000
+fcntl(1, F_DUPFD_CLOEXEC, 0)            = 5
+fcntl(2, F_DUPFD_CLOEXEC, 0)            = 6
+mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fa822c4e000
+mprotect(0x7fa822c4f000, 8388608, PROT_READ|PROT_WRITE) = 0
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fa82344e990, parent_tid=0x7fa82344e990, exit_signal=0, stack=0x7fa822c4e000, stack_size=0x7ffe80, tls=0x7fa82344e6c0} => {parent_tid=[6148]}, 88) = 6148
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+futex(0x562bcb1ee290, FUTEX_WAKE_PRIVATE, 1) = 1
+futex(0x562bcb1ee240, FUTEX_WAKE_PRIVATE, 1) = 1
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c80c2000
+brk(0x562bcb216000)                     = 0x562bcb216000
+futex(0x562bcb1999cc, FUTEX_WAKE_PRIVATE, 2147483647) = 1
+futex(0x562bcb1999d0, FUTEX_WAKE_PRIVATE, 1) = 1
+futex(0x562bcb19eedc, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY) = 0
+futex(0x562bcb19eee0, FUTEX_WAKE_PRIVATE, 1) = 0
+futex(0x562bcb1991bc, FUTEX_WAKE_PRIVATE, 2147483647) = 1
+ioctl(0, TCGETS, {c_iflag=ICRNL|IXON, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+getpid()                                = 6135
+pipe2([7, 8], O_CLOEXEC)                = 0
+mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fa82244d000
+mprotect(0x7fa82244e000, 8388608, PROT_READ|PROT_WRITE) = 0
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fa822c4d990, parent_tid=0x7fa822c4d990, exit_signal=0, stack=0x7fa82244d000, stack_size=0x7ffe80, tls=0x7fa822c4d6c0} => {parent_tid=[6149]}, 88) = 6149
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+rt_sigaction(SIGINT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGINT, {sa_handler=0x562b8fdcc330, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe8c7e34050}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGQUIT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGQUIT, {sa_handler=0x562b8fdcc330, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe8c7e34050}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGCONT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGCONT, {sa_handler=0x562b8fdcc330, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe8c7e34050}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+ioctl(1, TCGETS, {c_iflag=ICRNL|IXON, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+openat(AT_FDCWD, "/root/.terminfo/x/xterm-256color", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/root/.terminfo/78/xterm-256color", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/etc/terminfo/x/xterm-256color", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/etc/terminfo/78/xterm-256color", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/lib/terminfo/x/xterm-256color", O_RDONLY|O_CLOEXEC) = 9
+lseek(9, 0, SEEK_CUR)                   = 0
+fstat(9, {st_mode=S_IFREG|0644, st_size=3912, ...}) = 0
+pread64(9, "\36\2%\0&\0\17\0\235\1Z\6xterm-256color|xterm"..., 3912, 0) = 3912
+close(9)                                = 0
+write(1, "\33[?1h\33=", 7)              = 7
+ioctl(0, TCGETS, {c_iflag=ICRNL|IXON, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+rt_sigaction(SIGCHLD, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGCHLD, {sa_handler=0x562b8fdcc330, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe8c7e34050}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGWINCH, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGWINCH, {sa_handler=0x562b8fdcc330, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe8c7e34050}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+ioctl(0, TCGETS, {c_iflag=ICRNL|IXON, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+write(5, "Waiting for HTTP connections on "..., 46) = 46
+rt_sigaction(SIGTERM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGTERM, {sa_handler=0x562b8fdcc330, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe8c7e34050}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+brk(0x562bcb237000)                     = 0x562bcb237000
+read(3, "\261\303\33\235", 4)           = 4
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c80c1000
+brk(0x562bcb258000)                     = 0x562bcb258000
+mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fa821c4c000
+mprotect(0x7fa821c4d000, 8388608, PROT_READ|PROT_WRITE) = 0
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fa82244c990, parent_tid=0x7fa82244c990, exit_signal=0, stack=0x7fa821c4c000, stack_size=0x7ffe80, tls=0x7fa82244c6c0} => {parent_tid=[6150]}, 88) = 6150
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe8c80c0000
+epoll_create1(EPOLL_CLOEXEC)            = 9
+mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fa82144b000
+mprotect(0x7fa82144c000, 8388608, PROT_READ|PROT_WRITE) = 0
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fa821c4b990, parent_tid=0x7fa821c4b990, exit_signal=0, stack=0x7fa82144b000, stack_size=0x7ffe80, tls=0x7fa821c4b6c0} => {parent_tid=[6151]}, 88) = 6151
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_TCP) = 10
+socket(AF_INET6, SOCK_DGRAM|SOCK_CLOEXEC, IPPROTO_IP) = 11
+close(11)                               = 0
+socket(AF_INET, SOCK_DGRAM|SOCK_CLOEXEC, IPPROTO_IP) = 11
+close(11)                               = 0
+socket(AF_UNIX, SOCK_DGRAM|SOCK_CLOEXEC, 0) = 11
+close(11)                               = 0
+setsockopt(10, SOL_SOCKET, SO_REUSEADDR, [1], 4) = 0
+bind(10, {sa_family=AF_INET, sin_port=htons(8080), sin_addr=inet_addr("0.0.0.0")}, 16) = 0
+getsockname(10, {sa_family=AF_INET, sin_port=htons(8080), sin_addr=inet_addr("0.0.0.0")}, [16]) = 0
+listen(10, 512)                         = 0
+mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fa820c4a000
+mprotect(0x7fa820c4b000, 8388608, PROT_READ|PROT_WRITE) = 0
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fa82144a990, parent_tid=0x7fa82144a990, exit_signal=0, stack=0x7fa820c4a000, stack_size=0x7ffe80, tls=0x7fa82144a6c0} => {parent_tid=[6152]}, 88) = 6152
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+mmap(NULL, 266240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fe8c46ff000
+mprotect(0x7fe8c4700000, 262144, PROT_READ|PROT_WRITE) = 0
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fe8c473f990, parent_tid=0x7fe8c473f990, exit_signal=0, stack=0x7fe8c46ff000, stack_size=0x3fe80, tls=0x7fe8c473f6c0} => {parent_tid=[6153]}, 88) = 6153
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+mprotect(0x7fe8c4b72000, 4096, PROT_READ|PROT_WRITE) = 0
+madvise(0x7fe8c4b72000, 4096, MADV_DODUMP) = 0
+futex(0x562bcb1ee294, FUTEX_WAKE_PRIVATE, 1) = 1
+futex(0x562bcb1ee240, FUTEX_WAKE_PRIVATE, 1) = 1
+futex(0x562bcb1ee290, FUTEX_WAKE_PRIVATE, 1) = 1
+futex(0x562bcb1ee240, FUTEX_WAKE_PRIVATE, 1) = 1
+futex(0x562bcb1c2410, FUTEX_WAKE_PRIVATE, 1) = 1
+futex(0x562bcb1c23c0, FUTEX_WAKE_PRIVATE, 1) = 1
+futex(0x562bcb1ee294, FUTEX_WAKE_PRIVATE, 1) = 1
+futex(0x562bcb1ee240, FUTEX_WAKE_PRIVATE, 1) = 1
+futex(0x562bcb1c2414, FUTEX_WAKE_PRIVATE, 1) = 1
+futex(0x562bcb1c23c0, FUTEX_WAKE_PRIVATE, 1) = 1
+futex(0x562bcb1ee290, FUTEX_WAKE_PRIVATE, 1) = 1
+futex(0x562bcb1ee240, FUTEX_WAKE_PRIVATE, 1) = 1
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+sched_yield()                           = 0
+futex(0x562bcb1ee2f0, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY) = ? ERESTARTSYS (To be restarted if SA_RESTART is set)
+strace: Process 6135 detached

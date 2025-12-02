@@ -1,0 +1,876 @@
+brk(NULL) = va:0x43b800000
+access("/etc/ld.so.preload", R_OK) = No such file or directory (-2)
+openat(AT_FDCWD, "/usr/local/lib/glibc-hwcaps/x86-64-v3/libm.so.6", O_RDONLY|O_CLOEXEC) = No such file or directory (-2)
+newfstatat(AT_FDCWD, "/usr/local/lib/glibc-hwcaps/x86-64-v3/", <out>stat:0x10000fca60, 0x0) = No such file or directory (-2)
+openat(AT_FDCWD, "/usr/local/lib/glibc-hwcaps/x86-64-v2/libm.so.6", O_RDONLY|O_CLOEXEC) = No such file or directory (-2)
+newfstatat(AT_FDCWD, "/usr/local/lib/glibc-hwcaps/x86-64-v2/", <out>stat:0x10000fca60, 0x0) = No such file or directory (-2)
+openat(AT_FDCWD, "/usr/local/lib/libm.so.6", O_RDONLY|O_CLOEXEC) = No such file or directory (-2)
+newfstatat(AT_FDCWD, "/usr/local/lib/", <out>stat:0x10000fca60, 0x0) = No such file or directory (-2)
+openat(AT_FDCWD, "/usr/lib/glibc-hwcaps/x86-64-v3/libm.so.6", O_RDONLY|O_CLOEXEC) = No such file or directory (-2)
+newfstatat(AT_FDCWD, "/usr/lib/glibc-hwcaps/x86-64-v3/", <out>stat:0x10000fca60, 0x0) = No such file or directory (-2)
+openat(AT_FDCWD, "/usr/lib/glibc-hwcaps/x86-64-v2/libm.so.6", O_RDONLY|O_CLOEXEC) = No such file or directory (-2)
+newfstatat(AT_FDCWD, "/usr/lib/glibc-hwcaps/x86-64-v2/", <out>stat:0x10000fca60, 0x0) = No such file or directory (-2)
+openat(AT_FDCWD, "/usr/lib/libm.so.6", O_RDONLY|O_CLOEXEC) = No such file or directory (-2)
+newfstatat(AT_FDCWD, "/usr/lib/", <out>stat:{st_size=0, st_mode=040755, ...}, 0x0) = OK
+openat(AT_FDCWD, "/lib/glibc-hwcaps/x86-64-v3/libm.so.6", O_RDONLY|O_CLOEXEC) = No such file or directory (-2)
+newfstatat(AT_FDCWD, "/lib/glibc-hwcaps/x86-64-v3/", <out>stat:0x10000fca60, 0x0) = No such file or directory (-2)
+openat(AT_FDCWD, "/lib/glibc-hwcaps/x86-64-v2/libm.so.6", O_RDONLY|O_CLOEXEC) = No such file or directory (-2)
+newfstatat(AT_FDCWD, "/lib/glibc-hwcaps/x86-64-v2/", <out>stat:0x10000fca60, 0x0) = No such file or directory (-2)
+openat(AT_FDCWD, "/lib/libm.so.6", O_RDONLY|O_CLOEXEC) = No such file or directory (-2)
+newfstatat(AT_FDCWD, "/lib/", <out>stat:{st_size=0, st_mode=040755, ...}, 0x0) = OK
+openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = fd:3
+fstat(fd:3, <out>stat:{st_size=9115, st_mode=0100644, ...}) = OK
+mmap(NULL, 9115, PROT_READ, MAP_PRIVATE, fd:3, 0) = va:0x1000102000
+close(fd:3) = OK
+openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = fd:3
+read(fd:3, <out>"\x7FELF\x02\x01\x01\x03\x00\x00\x00\x00\x00\x00\x00\x00\x03\x00>\x00\x01\x00\x00\x00"..., 832) = 832
+fstat(fd:3, <out>stat:{st_size=952616, st_mode=0100644, ...}) = OK
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x1000105000
+mmap(NULL, 950296, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, fd:3, 0) = va:0x1000176000
+mmap(va:0x1000186000, 520192, PROT_EXEC|PROT_READ, MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED, fd:3, 65536) = va:0x1000186000
+mmap(va:0x1000205000, 360448, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED, fd:3, 585728) = va:0x1000205000
+mmap(va:0x100025d000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED, fd:3, 946176) = va:0x100025d000
+close(fd:3) = OK
+openat(AT_FDCWD, "/usr/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = No such file or directory (-2)
+openat(AT_FDCWD, "/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = No such file or directory (-2)
+openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = fd:3
+read(fd:3, <out>"\x7FELF\x02\x01\x01\x03\x00\x00\x00\x00\x00\x00\x00\x00\x03\x00>\x00\x01\x00\x00\x00"..., 832) = 832
+pread64(fd:3, <out>"\x06\x00\x00\x00\x04\x00\x00\x00@\x00\x00\x00\x00\x00\x00\x00@\x00\x00\x00\x00\x00\x00\x00"..., 784, 64) = 784
+fstat(fd:3, <out>stat:{st_size=2125328, st_mode=0100755, ...}) = OK
+pread64(fd:3, <out>"\x06\x00\x00\x00\x04\x00\x00\x00@\x00\x00\x00\x00\x00\x00\x00@\x00\x00\x00\x00\x00\x00\x00"..., 784, 64) = 784
+mmap(NULL, 2170256, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, fd:3, 0) = va:0x100025f000
+mmap(va:0x1000287000, 1605632, PROT_EXEC|PROT_READ, MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED, fd:3, 163840) = va:0x1000287000
+mmap(va:0x100040f000, 323584, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED, fd:3, 1769472) = va:0x100040f000
+mmap(va:0x100045e000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED, fd:3, 2088960) = va:0x100045e000
+mmap(va:0x1000464000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_FIXED, fd:-1, 0) = va:0x1000464000
+close(fd:3) = OK
+mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x1000107000
+arch_prctl(0x1002, 0x1000107080, ...) = 0x0
+set_tid_address(0x1000107350, 0x1000107080, ...) = 0x1
+set_robust_list(0x1000107360, 0x18, ...) = Function not implemented (-38)
+rseq(0x10001079a0, 0x20, ...) = Function not implemented (-38)
+mprotect(va:0x100045e000, 16384, PROT_READ) = OK
+mprotect(va:0x100025d000, 4096, PROT_READ) = OK
+mprotect(va:0x1001312000, 8192, PROT_READ) = OK
+mprotect(va:0x1000172000, 8192, PROT_READ) = OK
+prlimit64(0x0, 0x3, ...) = 0x0
+munmap(va:0x1000102000) = OK
+rt_sigaction(0xb, 0x0, ...) = 0x0
+rt_sigaction(0xb, 0x10000fd550, ...) = 0x0
+rt_sigaction(0x8, 0x0, ...) = 0x0
+rt_sigaction(0x8, 0x10000fd560, ...) = 0x0
+rt_sigaction(0xd, 0x10000fd4e0, ...) = 0x0
+openat(AT_FDCWD, "/sys/devices/system/cpu/online", O_RDONLY|O_CLOEXEC) = No such file or directory (-2)
+openat(AT_FDCWD, "/proc/stat", O_RDONLY|O_CLOEXEC) = No such file or directory (-2)
+sched_getaffinity(0x0, 0x1000, ...) = 0x1000
+membarrier(0x0, 0x0, ...) = 0x7f
+membarrier(0x10, 0x0, ...) = 0x0
+statfs("/sys/fs/cgroup", <out>statfs:0x10000fd628) = No such file or directory (-2)
+getrandom(0x1000469178, 0x8, ...) = 0x8
+brk(NULL) = va:0x43b800000
+brk(va:0x43b821000) = va:0x43b821000
+openat(AT_FDCWD, "/proc/self/mountinfo", O_RDONLY) = No such file or directory (-2)
+getpid() = pid:1
+sched_getaffinity(0x1, 0x80, ...) = 0x80
+get_mempolicy(0x0, 0x0, ...) = Function not implemented (-38)
+sysinfo(0x10000fd640, 0x0, ...) = 0x0
+statfs("/sys/fs/cgroup", <out>statfs:0x10000fd6f0) = No such file or directory (-2)
+openat(AT_FDCWD, "/proc/self/mountinfo", O_RDONLY) = No such file or directory (-2)
+getpid() = pid:1
+sched_getaffinity(0x1, 0x80, ...) = 0x80
+rt_sigaction(0x22, 0x0, ...) = 0x0
+rt_sigaction(0x22, 0x10000fd560, ...) = 0x0
+openat(AT_FDCWD, "/dev/urandom", O_RDONLY|O_CLOEXEC) = fd:3
+read(fd:3, <out>"\xA8\x06\x15\x0C\xA1\xD5\xCE\xBF\x14"\xE5dX\xF3\xED)", 16) = 16
+getpid() = pid:1
+openat(AT_FDCWD, "/proc/1/stat", O_RDONLY) = No such file or directory (-2)
+socket(AF_UNIX, SOCK_CLOEXEC|SOCK_STREAM, 0) = fd:4
+fchmod(0x4, 0x180, ...) = Function not implemented (-38)
+rt_sigaction(0x21, 0x10000fd4e0, ...) = 0x0
+rt_sigprocmask(0x1, 0x10000fd6a8, ...) = 0x0
+mmap(NULL, 69632, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, fd:-1, 0) = va:0x100010a000
+mprotect(va:0x100010b000, 65536, PROT_READ|PROT_WRITE) = OK
+rt_sigprocmask(0x0, 0x1000434e30, ...) = 0x0
+clone3(0x10000fd590, 0x58, ...) = Function not implemented (-38)
+clone(CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_PIDFD|CLONE_PARENT|CLONE_THREAD|CLONE_PARENT_SETTID|0x70, va:0x100011a990, <ref:0x100011a990>va:0x2, va:0x100011a6c0, va:0x100011a6c0) = pid:2
+rt_sigprocmask(0x2, 0x10000fd698, ...) = 0x0
+prlimit64(0x0, 0x9, ...) = 0x0
+mmap(NULL, 2011475968, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x100159d000
+munmap(va:0x100159d000) = OK
+madvise(0x100159e000, 0x77e4a000, ...) = 0x0
+openat(AT_FDCWD, "/sys/devices/system/cpu/cpu0/cache/index0/size", O_RDONLY) = No such file or directory (-2)
+openat(AT_FDCWD, "/sys/devices/system/cpu/cpu0/cache/index1/size", O_RDONLY) = No such file or directory (-2)
+openat(AT_FDCWD, "/sys/devices/system/cpu/cpu0/cache/index2/size", O_RDONLY) = No such file or directory (-2)
+openat(AT_FDCWD, "/sys/devices/system/cpu/cpu0/cache/index3/size", O_RDONLY) = No such file or directory (-2)
+openat(AT_FDCWD, "/sys/devices/system/cpu/cpu0/cache/index4/size", O_RDONLY) = No such file or directory (-2)
+mmap(NULL, 18194432, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x10793e8000
+madvise(0x10793e8000, 0x115a000, ...) = 0x0
+mprotect(va:0x10793e8000, 40960, PROT_READ|PROT_WRITE) = OK
+madvise(0x10793e8000, 0xa000, ...) = 0x0
+mprotect(va:0x10794d7000, 40960, PROT_READ|PROT_WRITE) = OK
+madvise(0x10794d7000, 0xa000, ...) = 0x0
+mprotect(va:0x10795c6000, 20480, PROT_READ|PROT_WRITE) = OK
+madvise(0x10795c6000, 0x5000, ...) = 0x0
+mprotect(va:0x107963d000, 8192, PROT_READ|PROT_WRITE) = OK
+madvise(0x107963d000, 0x2000, ...) = 0x0
+mmap(NULL, 823296, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x1000471000
+openat(AT_FDCWD, "/proc/meminfo", O_RDONLY) = No such file or directory (-2)
+sysinfo(0x10000fd560, 0x43b800290, ...) = 0x0
+prlimit64(0x0, 0x9, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=0, tv_nsec=664492795}) = OK
+mprotect(va:0x1003800000, 4096, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003800000, 0x1000, ...) = 0x0
+mprotect(va:0x1003c00000, 4096, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003c00000, 0x1000, ...) = 0x0
+mprotect(va:0x1004000000, 4096, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004000000, 0x1000, ...) = 0x0
+mprotect(va:0x1004400000, 4096, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004400000, 0x1000, ...) = 0x0
+mprotect(va:0x1001800000, 4096, PROT_READ|PROT_WRITE) = OK
+madvise(0x1001800000, 0x1000, ...) = 0x0
+mmap(NULL, 151552, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x100053a000
+mmap(NULL, 126976, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x100055f000
+munmap(va:0x100055f000) = OK
+munmap(va:0x1000570000) = OK
+madvise(0x1000560000, 0x10000, ...) = 0x0
+mprotect(va:0x1000560000, 4096, PROT_READ|PROT_WRITE) = OK
+madvise(0x1000560000, 0x1000, ...) = 0x0
+mprotect(va:0x1001188000, 4096, PROT_READ|PROT_WRITE) = OK
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=0, tv_nsec=731894885}) = OK
+mprotect(va:0x1001188000, 4096, PROT_READ) = OK
+rt_sigprocmask(0x1, 0x10000fd710, ...) = 0x0
+gettid() = pid:1
+openat(AT_FDCWD, "/proc/self/maps", O_RDONLY|O_CLOEXEC) = No such file or directory (-2)
+mprotect(va:0x1004001000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004001000, 0x10000, ...) = 0x0
+mprotect(va:0x1001801000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1001801000, 0x10000, ...) = 0x0
+mprotect(va:0x1000561000, 4096, PROT_READ|PROT_WRITE) = OK
+madvise(0x1000561000, 0x1000, ...) = 0x0
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x1000102000
+lstat(0x10000fd4e0, 0x10000fd3a0, ...) = 0x0
+stat("/etc/localtime", <out>stat:{st_size=114, st_mode=0100644, ...}) = OK
+openat(AT_FDCWD, "/etc/localtime", O_RDONLY|O_CLOEXEC) = fd:5
+fstat(fd:5, <out>stat:{st_size=114, st_mode=0100644, ...}) = OK
+flock(0x5, 0x5, ...) = 0x0
+fstat(fd:5, <out>stat:{st_size=114, st_mode=0100644, ...}) = OK
+pread64(fd:5, <out>"TZif2\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00"..., 114, 0) = 114
+flock(0x5, 0x8, ...) = 0x0
+close(fd:5) = OK
+readlink("/etc/localtime", <out>"../usr/share/zoneinfo/Et"..., 256) = 29
+mprotect(va:0x1004011000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004011000, 0x10000, ...) = 0x0
+mprotect(va:0x1004021000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004021000, 0x10000, ...) = 0x0
+mprotect(va:0x1004031000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004031000, 0x10000, ...) = 0x0
+mprotect(va:0x1004041000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004041000, 0x10000, ...) = 0x0
+mprotect(va:0x1004051000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004051000, 0x10000, ...) = 0x0
+mprotect(va:0x1004061000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004061000, 0x10000, ...) = 0x0
+mprotect(va:0x1004071000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004071000, 0x10000, ...) = 0x0
+mprotect(va:0x1004081000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004081000, 0x10000, ...) = 0x0
+mprotect(va:0x1004091000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004091000, 0x10000, ...) = 0x0
+mprotect(va:0x10040a1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10040a1000, 0x10000, ...) = 0x0
+mprotect(va:0x10040b1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10040b1000, 0x10000, ...) = 0x0
+mprotect(va:0x10040c1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10040c1000, 0x10000, ...) = 0x0
+mprotect(va:0x10040d1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10040d1000, 0x10000, ...) = 0x0
+mprotect(va:0x10040e1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10040e1000, 0x10000, ...) = 0x0
+mprotect(va:0x10040f1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10040f1000, 0x10000, ...) = 0x0
+mprotect(va:0x1004101000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004101000, 0x10000, ...) = 0x0
+mprotect(va:0x1004111000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004111000, 0x10000, ...) = 0x0
+mprotect(va:0x1004121000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004121000, 0x10000, ...) = 0x0
+mprotect(va:0x1004131000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004131000, 0x10000, ...) = 0x0
+mprotect(va:0x1004141000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004141000, 0x10000, ...) = 0x0
+mprotect(va:0x1004151000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004151000, 0x10000, ...) = 0x0
+mprotect(va:0x1004161000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004161000, 0x10000, ...) = 0x0
+mprotect(va:0x1004171000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004171000, 0x10000, ...) = 0x0
+mprotect(va:0x1004181000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004181000, 0x10000, ...) = 0x0
+mprotect(va:0x1004191000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004191000, 0x10000, ...) = 0x0
+mprotect(va:0x10041a1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10041a1000, 0x10000, ...) = 0x0
+mprotect(va:0x10041b1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10041b1000, 0x10000, ...) = 0x0
+mprotect(va:0x10041c1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10041c1000, 0x10000, ...) = 0x0
+mprotect(va:0x10041d1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10041d1000, 0x10000, ...) = 0x0
+read(fd:3, <out>">\xD0v\xF7F\x02\x8A ", 8) = 8
+time(0x0, 0x10000fd530, ...) = 0x692ee5be
+getcwd(0x10000fd650, 0x100, ...) = 0x2
+mprotect(va:0x10041e1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10041e1000, 0x10000, ...) = 0x0
+readlink("/proc", <out>buf:0x10000fd1b0, 1023) = No such file or directory (-2)
+readlink("/usr", <out>buf:0x10000fd1c0, 1023) = Invalid argument (-22)
+readlink("/usr/src", <out>buf:0x10000fd1c0, 1023) = Invalid argument (-22)
+readlink("/usr/src/SimpleHttpServer", <out>buf:0x10000fd1c0, 1023) = Invalid argument (-22)
+mmap(NULL, 4194304, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x1000570000
+mprotect(va:0x1000570000, 65536, PROT_READ|PROT_WRITE) = OK
+mprotect(va:0x10041f1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10041f1000, 0x10000, ...) = 0x0
+stat("/", <out>stat:{st_size=0, st_mode=040777, ...}) = OK
+lstat(0x10000fd420, 0x10000fd2e0, ...) = No such file or directory (-2)
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=1, tv_nsec=78904939}) = OK
+membarrier(0x8, 0x0, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=1, tv_nsec=86226853}) = OK
+mprotect(va:0x10793f2000, 40960, PROT_READ|PROT_WRITE) = OK
+madvise(0x10793f2000, 0xa000, ...) = 0x0
+mprotect(va:0x10794e1000, 40960, PROT_READ|PROT_WRITE) = OK
+madvise(0x10794e1000, 0xa000, ...) = 0x0
+mprotect(va:0x10795cb000, 20480, PROT_READ|PROT_WRITE) = OK
+madvise(0x10795cb000, 0x5000, ...) = 0x0
+mprotect(va:0x107963f000, 4096, PROT_READ|PROT_WRITE) = OK
+madvise(0x107963f000, 0x1000, ...) = 0x0
+mprotect(va:0x1006400000, 4096, PROT_READ|PROT_WRITE) = OK
+madvise(0x1006400000, 0x1000, ...) = 0x0
+sysinfo(0x10000fd0c0, 0x10000fd2c4, ...) = 0x0
+prlimit64(0x0, 0x9, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=1, tv_nsec=130543919}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=1, tv_nsec=135923000}) = OK
+mprotect(va:0x1003c01000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003c01000, 0x10000, ...) = 0x0
+mprotect(va:0x1003c11000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003c11000, 0x10000, ...) = 0x0
+mprotect(va:0x1003c21000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003c21000, 0x10000, ...) = 0x0
+mprotect(va:0x1003c31000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003c31000, 0x10000, ...) = 0x0
+mprotect(va:0x1003c41000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003c41000, 0x10000, ...) = 0x0
+mprotect(va:0x1003c51000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003c51000, 0x10000, ...) = 0x0
+mprotect(va:0x1003c61000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003c61000, 0x10000, ...) = 0x0
+mprotect(va:0x1003c71000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003c71000, 0x10000, ...) = 0x0
+mprotect(va:0x1003c81000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003c81000, 0x10000, ...) = 0x0
+mprotect(va:0x1003c91000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003c91000, 0x10000, ...) = 0x0
+mprotect(va:0x1003ca1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003ca1000, 0x10000, ...) = 0x0
+mprotect(va:0x1003cb1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003cb1000, 0x10000, ...) = 0x0
+mprotect(va:0x1003cc1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003cc1000, 0x10000, ...) = 0x0
+mprotect(va:0x1003cd1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003cd1000, 0x10000, ...) = 0x0
+mprotect(va:0x1003ce1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003ce1000, 0x10000, ...) = 0x0
+mprotect(va:0x1003cf1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003cf1000, 0x10000, ...) = 0x0
+mprotect(va:0x1003d01000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003d01000, 0x10000, ...) = 0x0
+mprotect(va:0x1003d11000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003d11000, 0x10000, ...) = 0x0
+mprotect(va:0x1003d21000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003d21000, 0x10000, ...) = 0x0
+mprotect(va:0x1003d31000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003d31000, 0x10000, ...) = 0x0
+mprotect(va:0x1003d41000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003d41000, 0x10000, ...) = 0x0
+mprotect(va:0x1003d51000, 69632, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003d51000, 0x11000, ...) = 0x0
+mprotect(va:0x1003d62000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003d62000, 0x10000, ...) = 0x0
+mprotect(va:0x1003d72000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003d72000, 0x10000, ...) = 0x0
+mprotect(va:0x1003d82000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003d82000, 0x10000, ...) = 0x0
+mprotect(va:0x1003d92000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003d92000, 0x10000, ...) = 0x0
+mprotect(va:0x1003da2000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003da2000, 0x10000, ...) = 0x0
+mprotect(va:0x1003db2000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1003db2000, 0x10000, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=1, tv_nsec=334403933}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=1, tv_nsec=339651726}) = OK
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=1, tv_nsec=344751694}) = OK
+lstat(0x10000fd420, 0x10000fd2e0, ...) = No such file or directory (-2)
+stat("/", <out>stat:{st_size=0, st_mode=040777, ...}) = OK
+stat("/wwwroot", <out>stat:0x10000fd2d8) = No such file or directory (-2)
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x1000103000
+brk(va:0x43b842000) = va:0x43b842000
+mprotect(va:0x1000562000, 4096, PROT_READ|PROT_WRITE) = OK
+madvise(0x1000562000, 0x1000, ...) = 0x0
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=1, tv_nsec=379480467}) = OK
+mprotect(va:0x1004201000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004201000, 0x10000, ...) = 0x0
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x1000104000
+fcntl(0x1, 0x406, ...) = 0x5
+fcntl(0x2, 0x406, ...) = 0x6
+mprotect(va:0x1004211000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004211000, 0x10000, ...) = 0x0
+read(fd:3, <out>"\xD4\xD3G\x80\xC0O\x0D\x96\x90bZ\x91S\xC7\x96\xB4\x16\xC0L\xCCi\xAE%\xB7"..., 32) = 32
+mmap(NULL, 69632, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, fd:-1, 0) = va:0x1000970000
+mprotect(va:0x1000971000, 65536, PROT_READ|PROT_WRITE) = OK
+rt_sigprocmask(0x0, 0x1000434e30, ...) = 0x0
+clone(CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_PIDFD|CLONE_PTRACE|CLONE_VFORK|CLONE_PARENT|CLONE_THREAD|CLONE_NEWNS|CLONE_SYSVSEM|CLONE_PARENT_SETTID|CLONE_UNTRACED|0x70, va:0x1000980990, <rt_sigprocmask(0x2, 0x10000fcd78, ...) = 0x0
+set_robust_list(0x100011a9a0, 0x18, ...) = Function not implemented (-38)
+rt_sigprocmask(0x2, 0x100011afb0, ...) = 0x0
+gettid() = pid:2
+getpid() = pid:1
+prctl(0xf, 0x1001184add, ...) = 0x0
+rt_sigprocmask(0x1, 0x1000119ce0, ...) = 0x0
+mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x107a542000
+munmap(va:0x107a542000) = OK
+munmap(va:0x1080000000) = OK
+mprotect(va:0x107c000000, 135168, PROT_READ|PROT_WRITE) = OK
+sched_getaffinity(0x2, 0x20, ...) = 0x20
+set_robust_list(0x10009809a0, 0x18, ...) = Function not implemented (-38)
+rt_sigprocmask(0x2, 0x1000980fb0, ...) = 0x0
+rt_sigprocmask(0x1, 0x100097fcb0, ...) = 0x0
+gettid() = pid:3
+mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x1080000000
+munmap(va:0x1084000000) = OK
+mprotect(va:0x1080000000, 135168, PROT_READ|PROT_WRITE) = OK
+sched_getaffinity(0x3, 0x20, ...) = 0x20
+getpid() = pid:1
+prctl(0xf, 0x100097fba0, ...) = 0x0
+sched_yield(0x10000fcf00, 0x0, ...) = 0x0
+futex(va:0x43b832f40, FUTEX_WAKE|FUTEX_PRIVATE_FLAG, 0x1) = OK
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x1000130000
+mprotect(va:0x1004221000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004221000, 0x10000, ...) = 0x0
+mprotect(va:0x1004231000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004231000, 0x10000, ...) = 0x0
+mprotect(va:0x1004241000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004241000, 0x10000, ...) = 0x0
+brk(va:0x43b863000) = va:0x43b863000
+mprotect(va:0x1004251000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004251000, 0x10000, ...) = 0x0
+mprotect(va:0x1004261000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004261000, 0x10000, ...) = 0x0
+mprotect(va:0x1004271000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004271000, 0x10000, ...) = 0x0
+mprotect(va:0x1004281000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004281000, 0x10000, ...) = 0x0
+mprotect(va:0x1004291000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004291000, 0x10000, ...) = 0x0
+mprotect(va:0x10042a1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10042a1000, 0x10000, ...) = 0x0
+mprotect(va:0x10042b1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10042b1000, 0x10000, ...) = 0x0
+mprotect(va:0x10042c1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10042c1000, 0x10000, ...) = 0x0
+mprotect(va:0x10042d1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10042d1000, 0x10000, ...) = 0x0
+mprotect(va:0x10042e1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10042e1000, 0x10000, ...) = 0x0
+mprotect(va:0x10042f1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10042f1000, 0x10000, ...) = 0x0
+mprotect(va:0x1004301000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004301000, 0x10000, ...) = 0x0
+mprotect(va:0x1004311000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004311000, 0x10000, ...) = 0x0
+mprotect(va:0x1004321000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004321000, 0x10000, ...) = 0x0
+mprotect(va:0x1004331000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004331000, 0x10000, ...) = 0x0
+ioctl(0x0, 0x5401, ...) = Inappropriate ioctl for device (-25)
+getpid() = pid:1
+pipe2(0x100132f8c8, 0x80000, ...) = 0x0
+mmap(NULL, 69632, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, fd:-1, 0) = va:0x1000996000
+mprotect(va:0x1000997000, 65536, PROT_READ|PROT_WRITE) = OK
+rt_sigprocmask(0x0, 0x1000434e30, ...) = 0x0
+clone(CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_PIDFD|CLONE_VFORK|CLONE_NEWNS|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_UNTRACED|0x70, va:0x10009a6990, <ref:0x10009a6990>va:0x4, va:0x10009a66c0,rt_sigprocmask(0x2, 0x10000fd028, ...) = 0x0
+rt_sigaction(0x2, 0x0, ...) = 0x0
+rt_sigaction(0x2, 0x10000fcfc0, ...) = 0x0
+rt_sigaction(0x3, 0x0, ...) = 0x0
+rt_sigaction(0x3, 0x10000fcfc0, ...) = 0x0
+rt_sigaction(0x12, 0x0, ...) = 0x0
+rt_sigaction(0x12, 0x10000fcfc0, ...) = 0x0
+ioctl(0x1, 0x5401, ...) = 0x0
+ioctl(0x0, 0x5401, ...) = Inappropriate ioctl for device (-25)
+Waiting for HTTP connections on port 8080 ...
+write(fd:5, "Waiting for HTTP connect"..., 46) = 46
+rt_sigaction(0xf, 0x0, ...) = 0x0
+rt_sigaction(0xf, 0x10000fd290, ...) = 0x0
+mprotect(va:0x1004341000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004341000, 0x10000, ...) = 0x0
+mprotect(va:0x1004351000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004351000, 0x10000, ...) = 0x0
+mprotect(va:0x1000563000, 4096, PROT_READ|PROT_WRITE) = OK
+madvise(0x1000563000, 0x1000, ...) = 0x0
+mprotect(va:0x1004361000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004361000, 0x10000, ...) = 0x0
+mprotect(va:0x1004371000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004371000, 0x10000, ...) = 0x0
+mprotect(va:0x1004381000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004381000, 0x10000, ...) = 0x0
+mprotect(va:0x1004391000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1004391000, 0x10000, ...) = 0x0
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x1000131000
+mprotect(va:0x10043a1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10043a1000, 0x10000, ...) = 0x0
+brk(va:0x43b884000) = va:0x43b884000
+mprotect(va:0x10043b1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10043b1000, 0x10000, ...) = 0x0
+mprotect(va:0x10043c1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10043c1000, 0x10000, ...) = 0x0
+mprotect(va:0x10043d1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10043d1000, 0x10000, ...) = 0x0
+mprotect(va:0x10043e1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10043e1000, 0x10000, ...) = 0x0
+mprotect(va:0x10043f1000, 61440, PROT_READ|PROT_WRITE) = OK
+madvise(0x10043f1000, 0xf000, ...) = 0x0
+mprotect(va:0x1006401000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1006401000, 0x10000, ...) = 0x0
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=1, tv_nsec=830974553}) = OK
+mprotect(va:0x1006411000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1006411000, 0x10000, ...) = 0x0
+mprotect(va:0x1006421000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1006421000, 0x10000, ...) = 0x0
+mprotect(va:0x1006431000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1006431000, 0x10000, ...) = 0x0
+mprotect(va:0x1006441000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1006441000, 0x10000, ...) = 0x0
+mprotect(va:0x1006451000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1006451000, 0x10000, ...) = 0x0
+mprotect(va:0x1006461000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1006461000, 0x10000, ...) = 0x0
+read(fd:3, <out>"\x88\xCF\x154", 4) = 4
+mprotect(va:0x1006471000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1006471000, 0x10000, ...) = 0x0
+mprotect(va:0x1006481000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1006481000, 0x10000, ...) = 0x0
+mprotect(va:0x1006491000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1006491000, 0x10000, ...) = 0x0
+mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x1000132000
+mprotect(va:0x10064a1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10064a1000, 0x10000, ...) = 0x0
+mprotect(va:0x10064b1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10064b1000, 0x10000, ...) = 0x0
+mprotect(va:0x10064c1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10064c1000, 0x10000, ...) = 0x0
+mprotect(va:0x10064d1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10064d1000, 0x10000, ...) = 0x0
+mprotect(va:0x10064e1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10064e1000, 0x10000, ...) = 0x0
+mprotect(va:0x10064f1000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x10064f1000, 0x10000, ...) = 0x0
+mprotect(va:0x1006501000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1006501000, 0x10000, ...) = 0x0
+mprotect(va:0x1006511000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1006511000, 0x10000, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=1, tv_nsec=964547179}) = OK
+clock_gettime(CLOCK_REALTIME, <out>timespec:{tv_sec=1764681150, tv_nsec=950582864}) = OK
+clock_gettime(CLOCK_REALTIME, <out>timespec:{tv_sec=1764681150, tv_nsec=956204383}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=1, tv_nsec=981131840}) = OK
+mmap(NULL, 69632, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, fd:-1, 0) = va:0x10009bc000
+mprotect(va:0x10009bd000, 65536, PROT_READ|PROT_WRITE) = OK
+rt_sigprocmask(0x0, 0x1000434e30, ...) = 0x0
+clone(CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_PIDFD|CLONE_PTRACE|CLONE_PARENT|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_UNTRACED|0x70, va:0x10009cc990, <ref:0x10009cc990>va:0x5, rt_sigprocmask(0x2, 0x10000fcf28, ...) = 0x0
+futex(va:0x43b832f40, FUTEX_WAIT_BITSET|FUTEX_PRIVATE_FLAG|FUTEX_CLOCK_REALTIME) = OK
+futex(va:0x43b832ef0, FUTEX_WAKE|FUTEX_PRIVATE_FLAG, 0x1) = OK
+set_robust_list(0x10009a69a0, 0x18, ...) = Function not implemented (-38)
+rt_sigprocmask(0x2, 0x10009a6fb0, ...) = 0x0
+mmap(va:0x1084000000, 67108864, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x1084000000
+mprotect(va:0x1084000000, 135168, PROT_READ|PROT_WRITE) = OK
+prctl(0xf, 0x100117c7c7, ...) = 0x0
+set_robust_list(0x10009cc9a0, 0x18, ...) = Function not implemented (-38)
+rt_sigprocmask(0x2, 0x10009ccfb0, ...) = 0x0
+rt_sigprocmask(0x1, 0x10009cbcb0, ...) = 0x0
+gettid() = pid:5
+mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x1088000000
+munmap(va:0x108c000000) = OK
+mprotect(va:0x1088000000, 135168, PROT_READ|PROT_WRITE) = OK
+sched_getaffinity(0x5, 0x20, ...) = 0x20
+getpid() = pid:1
+prctl(0xf, 0x10009cbbe0, ...) = 0x0
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=2, tv_nsec=78084734}) = OK
+sched_yield(0x10000fd0b0, 0x0, ...) = 0x0
+clock_gettime(CLOCK_REALTIME, <out>timespec:{tv_sec=1764681151, tv_nsec=66798196}) = OK
+epoll_create1(0x80000, 0x100651af60, ...) = 0x9
+brk(va:0x43b8a8000) = va:0x43b8a8000
+mmap(NULL, 69632, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, fd:-1, 0) = va:0x10009e2000
+mprotect(va:0x10009e3000, 65536, PROT_READ|PROT_WRITE) = OK
+rt_sigprocmask(0x0, 0x1000434e30, ...) = 0x0
+clone(CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_PIDFD|CLONE_THREAD|CLONE_NEWNS|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_UNTRACED|0x70, va:0x10009f2990, <ref:0x10009f2990>va:0x6, vrt_sigprocmask(0x2, 0x10000fc5f8, ...) = 0x0
+sched_yield(0x10009cbc00, 0xffffffff, ...) = 0x0
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=2, tv_nsec=131441169}) = OK
+read(fd:3, <out>"?\x16Z\xAD\xC3\xBEr(\xB5H_\xBA\xE95&\xA5zn2>\xEB\xDF\x99\xB5"..., 32) = 32
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=2, tv_nsec=142148934}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=146998567}) = OK
+set_robust_list(0x10009f29a0, 0x18, ...) = Function not implemented (-38)
+rt_sigprocmask(0x2, 0x10009f2fb0, ...) = 0x0
+rt_sigprocmask(0x1, 0x10009f1cb0, ...) = 0x0
+gettid() = pid:6
+mmap(va:0x108c000000, 67108864, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x108c000000
+mprotect(va:0x108c000000, 135168, PROT_READ|PROT_WRITE) = OK
+sched_getaffinity(0x6, 0x20, ...) = 0x20
+getpid() = pid:1
+prctl(0xf, 0x10009f1be0, ...) = 0x0
+sched_yield(0x10000fc780, 0x0, ...) = 0x0
+socket(AF_INET, SOCK_CLOEXEC|SOCK_STREAM, 6) = fd:10
+socket(AF_INET6, SOCK_CLOEXEC|SOCK_DGRAM, 0) = Address family not supported by protocol (-97)
+socket(AF_INET, SOCK_CLOEXEC|SOCK_DGRAM, 0) = fd:11
+close(fd:11) = OK
+socket(AF_UNIX, SOCK_CLOEXEC|SOCK_DGRAM, 0) = fd:11
+close(fd:11) = OK
+setsockopt(fd:10, 1, 2, "\x01\x00\x00\x00", 4) = OK
+bind(fd:10, sockaddr:{sa_family=AF_0xffffffff901f0002, ...}, 16) = OK
+getsockname(fd:10, <out>sockaddr:{sa_family=AF_0xffffffff901f0002, ...}, <ref:0x10000fc99c>16) = OK
+listen(0xa, 0x200, ...) = 0x0
+mmap(NULL, 69632, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, fd:-1, 0) = va:0x1000a08000
+mprotect(va:0x1000a09000, 65536, PROT_READ|PROT_WRITE) = OK
+rt_sigprocmask(0x0, 0x1000434e30, ...) = 0x0
+clone(CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_PIDFD|CLONE_PTRACE|CLONE_VFORK|CLONE_THREAD|CLONE_CHILD_CLEARTID|CLONE_UNTRACED|0x70, va:0x1000a18990, <ref:0x1000a18990>va:0x7, va:0x1000a186crt_sigprocmask(0x2, 0x10000fc7b8, ...) = 0x0
+set_robust_list(0x1000a189a0, 0x18, ...) = Function not implemented (-38)
+rt_sigprocmask(0x2, 0x1000a18fb0, ...) = 0x0
+rt_sigprocmask(0x1, 0x1000a17cb0, ...) = 0x0
+gettid() = pid:7
+mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x1090000000
+munmap(va:0x1094000000) = OK
+mprotect(va:0x1090000000, 135168, PROT_READ|PROT_WRITE) = OK
+sched_getaffinity(0x7, 0x20, ...) = 0x20
+getpid() = pid:1
+prctl(0xf, 0x1000a17be0, ...) = 0x0
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=2, tv_nsec=282508930}) = OK
+read(fd:3, <out>"\xF9\xD8x\x18\x94b\x8A\xA3?\x8Ak\xD0;\x92G\xFC\xEF\xAB+\xF1\xDA\xE3\x08\xCE"..., 32) = 32
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=2, tv_nsec=294776730}) = OK
+mprotect(va:0x1006521000, 65536, PROT_READ|PROT_WRITE) = OK
+madvise(0x1006521000, 0x10000, ...) = 0x0
+fcntl(0xa, 0x3, ...) = 0x2
+fcntl(0xa, 0x4, ...) = 0x0
+accept4(0xa, 0x10065212b0, ...) = Resource temporarily unavailable (-11)
+epoll_ctl(0x9, 0x1, ...) = 0x0
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=2, tv_nsec=317662914}) = OK
+read(fd:3, <out>"\xFEu\xF90\x09\xCE\xD3a\xA0\xFC`\xA5\xF6\x88g\xF1\x8A\xB4[<\xA3W\xDF\x9A"..., 32) = 32
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=329499165}) = OK
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=2, tv_nsec=334695110}) = OK
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=2, tv_nsec=339630875}) = OK
+sched_yield(0x10000fc940, 0x0, ...) = 0x0
+mmap(NULL, 266240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, fd:-1, 0) = va:0x107a557000
+mprotect(va:0x107a558000, 262144, PROT_READ|PROT_WRITE) = OK
+rt_sigprocmask(0x0, 0x1000434e30, ...) = 0x0
+clone(CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_PTRACE|CLONE_VFORK|CLONE_THREAD|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_DETACHED|CLONE_NEWCGROUP|CLONE_NEWIPC|CLONE_NEWUSER|CLONE_NEWPID|CLONE_Nrt_sigprocmask(0x2, 0x10000fc7c8, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+set_robust_list(0x107a5979a0, 0x18, ...) = Function not implemented (-38)
+rt_sigprocmask(0x2, 0x107a597fb0, ...) = 0x0
+rt_sigprocmask(0x1, 0x107a596cb0, ...) = 0x0
+gettid() = pid:8
+mmap(va:0x1094000000, 67108864, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, fd:-1, 0) = va:0x1094000000
+mprotect(va:0x1094000000, 135168, PROT_READ|PROT_WRITE) = OK
+sched_getaffinity(0x8, 0x20, ...) = 0x20
+getpid() = pid:1
+prctl(0xf, 0x107a596be0, ...) = 0x0
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=2, tv_nsec=411609988}) = OK
+getrusage(0x0, 0x107a596b70, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=419229916}) = OK
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=2, tv_nsec=424430430}) = OK
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=2, tv_nsec=429285392}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=434036682}) = OK
+sched_yield(0x10000fc950, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=444635218}) = OK
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=491142993}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=496354701}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=501446235}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=506686940}) = OK
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=553103967}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=558255368}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=563500797}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=568764043}) = OK
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=615923725}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=621093406}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=626229496}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=631484262}) = OK
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=677610698}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=682892965}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=688035885}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=693302218}) = OK
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=739357551}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=744551112}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=749655367}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=754725628}) = OK
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=800740328}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=805933115}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=811148081}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=816306228}) = OK
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=862094522}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=867288293}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=872511852}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=877543712}) = OK
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=923664120}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=928742989}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=934028604}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=939245711}) = OK
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=985671566}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=990882517}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=2, tv_nsec=996002225}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=3, tv_nsec=1223672}) = OK
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+getcpu(0x10000fcc84, 0x0, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=3, tv_nsec=47827149}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=3, tv_nsec=52959888}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=3, tv_nsec=58072636}) = OK
+getcpu(0x10000fcd24, 0x0, ...) = 0x0
+futex(va:0x43b832f44, FUTEX_WAKE|FUTEX_PRIVATE_FLAG, 0x1) = OK
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+futex(va:0x43b832f44, FUTEX_WAIT_BITSET|FUTEX_PRIVATE_FLAG|FUTEX_CLOCK_REALTIME) = OK
+futex(va:0x43b832ef0, FUTEX_WAKE|FUTEX_PRIVATE_FLAG, 0x1) = OK
+write(fd:5, "\x1B[40m\x1B[32minfo\x1B[39m\x1B[22m"..., 106) = 106
+write(fd:5, "\x1B[40m\x1B[32minfo\x1B[39m\x1B[22m"..., 115) = 115
+write(fd:5, "\x1B[40m\x1B[32minfo\x1B[39m\x1B[22m"..., 99) = 99
+write(fd:5, "\x1B[40m\x1B[32minfo\x1B[39m\x1B[22m"..., 88) = 88
+futex(va:0x43b888630, FUTEX_WAIT_BITSET|FUTEX_PRIVATE_FLAG) = Connection timed out (-110)
+futex(va:0x43b8885e0, FUTEX_WAKE|FUTEX_PRIVATE_FLAG, 0x1) = OK
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=3, tv_nsec=135342785}) = OK
+getrusage(0x0, 0x107a596b70, ...) = 0x0
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=3, tv_nsec=142888915}) = OK
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=3, tv_nsec=148004099}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=3, tv_nsec=152867577}) = OK
+sched_yield(0x10000fd660, 0xffffffff, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+futex(va:0x43b844690, FUTEX_WAIT_BITSET|FUTEX_PRIVATE_FLAG) = Connection timed out (-110)
+futex(va:0x43b844640, FUTEX_WAKE|FUTEX_PRIVATE_FLAG, 0x1) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=3, tv_nsec=174736821}) = OK
+clock_gettime(CLOCK_REALTIME, <out>timespec:{tv_sec=1764681152, tv_nsec=160620469}) = OK
+clock_gettime(CLOCK_REALTIME, <out>timespec:{tv_sec=1764681152, tv_nsec=166268157}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=3, tv_nsec=191422901}) = OK
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=3, tv_nsec=196849673}) = OK
+sched_yield(0x10000fd600, 0xffffffff, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x10009cbc00, 0xffffffff, ...) = 0x0
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=3, tv_nsec=211571412}) = OK
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=3, tv_nsec=216525151}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=3, tv_nsec=221259827}) = OK
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+sched_yield(0x1000a17c00, 0xa, ...) = 0x0
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=3, tv_nsec=388864986}) = OK
+clock_gettime(CLOCK_0x6, <out>timespec:{tv_sec=3, tv_nsec=393847671}) = OK
+clock_gettime(CLOCK_MONOTONIC, <out>timespec:{tv_sec=3, tv_nsec=398762018}) = OK
